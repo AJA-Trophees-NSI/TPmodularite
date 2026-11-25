@@ -16,9 +16,10 @@ def fenetre_balcon(x,y):
     rectangle(x,y,30,50)
 
     # balcon
-
+    turtle.pensize(3)
     for i in range (7):
         rectangle(x+25-i*5,y,10,25)
+    turtle.pensize(1)
 
 
 
