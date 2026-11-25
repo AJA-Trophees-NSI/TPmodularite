@@ -11,7 +11,7 @@ def facade(x, y_sol, couleur, niveau):
     remarque :
         Facade dessine une facade sans les élements interieurs
     '''
-    pass
+    rectangle(x,y_sol, 0,0)
 
 if __name__ == '__main__':
     facade(0,0,"red",0)
