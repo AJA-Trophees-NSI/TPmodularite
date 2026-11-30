@@ -11,7 +11,10 @@ def facade(x, y_sol, couleur, niveau):
     remarque :
         Facade dessine une facade sans les élements interieurs
     '''
-    pass
+    turtle.fillcolor(couleur)
+    turtle.begin_fill()
+    rectangle(x,y_sol, 140,60)
+    turtle.end_fill()
 
 if __name__ == '__main__':
     facade(0,0,"red",0)
