@@ -31,11 +31,11 @@ def immeuble(x, y_sol):
     # Dessin des étages
 
     for i in range(nbEtage):
-        etage(x, y_sol, couleurFacade, i)
+        etage(x, y_sol, couleurFacade, i+1)
 
     # Dessin du toit
 
-    pass
+    toit(x, y_sol, nbEtage)
 
 if __name__ == '__main__':
     immeuble(0,0)
