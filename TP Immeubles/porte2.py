@@ -13,7 +13,7 @@ def porte2(x,y,couleur):
         La partie semi circulaire a un rayon de 15 pixels
     '''
     turtle.penup()
-    turtle.goto(x,y)
+    turtle.goto(x-15,y)
     turtle.pendown()
     turtle.fillcolor(couleur)
     turtle.begin_fill()
