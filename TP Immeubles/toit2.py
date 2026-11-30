@@ -11,6 +11,7 @@ def toit2(x, y_sol, niveau):
     '''
     turtle.pensize(10)
     trait(x-80,y_sol+niveau*60+60,x+80,y_sol+niveau*60+60)
+    turtle.pensize(1)
     
 if __name__ == '__main__':
     toit2(0,0,0)

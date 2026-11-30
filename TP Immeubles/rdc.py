@@ -21,7 +21,7 @@ def rdc(x, y_sol, c_facade, c_porte):
     facade(x, y_sol, c_facade, 0)
 
     # Construit les 3 éléments (1 porte et 2 fenetres)
-    portePos = randint(0,3)
+    portePos = randint(0,2)
     for i in range(3):
         if portePos == i:
             if randint(0,1) == 0:

@@ -10,7 +10,7 @@ def sol(y_sol):
     Cete fonction dessine un trait horizontale de 3 pixels d'Ã©paisseur
     '''
     turtle.pensize(3)
-    trait(-380,0,380,0)
+    trait(-380,y_sol,380,y_sol)
     turtle.pensize(1)
     
 
