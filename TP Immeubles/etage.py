@@ -14,11 +14,11 @@ def etage(x, y_sol, couleur, niveau):
     Remarque
        Cette fonction dessine un étage d'un immeuble
     '''
-    facade(x-70, y_sol, couleur, niveau)
+    facade(x, y_sol, couleur, niveau)
 
     for i in range(3):
         if randint(1,2) == 1:
-            fenetre(x-55+i*40, y_sol+niveau*60)
+            fenetre(x+15+i*40, y_sol+niveau*60)
         else:
             fenetre_balcon(x-55+i*40, y_sol+niveau*60)
 
