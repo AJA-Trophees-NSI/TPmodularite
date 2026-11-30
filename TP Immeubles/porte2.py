@@ -12,9 +12,20 @@ def porte2(x,y,couleur):
         La partie rectangulaire a une hauteur de 40 pixels
         La partie semi circulaire a un rayon de 15 pixels
     '''
-    pass
+    turtle.penup()
+    turtle.goto(x,y)
+    turtle.pendown()
+    turtle.fillcolor(couleur)
+    turtle.begin_fill()
+    turtle.forward(30)
+    turtle.left(90)
+    turtle.forward(40)
+    turtle.circle(15,180)
+    turtle.forward(40)
+    turtle.left(90)
+    turtle.end_fill()
 
 if __name__ == '__main__':
-    porte2(0,0,"red")
+    porte2(10,0,"red")
     # On ferme la fenêtre s'il y a un clique gauche
     turtle.exitonclick()
