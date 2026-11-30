@@ -14,7 +14,7 @@ def porte(x,y,couleur):
     turtle.begin_fill()
     rectangle(x-15,y,30,50)
     turtle.end_fill()
-
+    
 
 if __name__ == '__main__':
     porte(0,0,"red")

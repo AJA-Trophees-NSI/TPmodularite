@@ -1,8 +1,9 @@
 from facade import facade
-from random import shuffle
+from porte2 import porte2
 from porte import porte
 from fenetre import fenetre
 import turtle
+from random import randint
 
 def rdc(x, y_sol, c_facade, c_porte):
     '''
@@ -17,11 +18,17 @@ def rdc(x, y_sol, c_facade, c_porte):
         Puis les 3 élements : 1 porte et 2 fenêtres disposées au hasard
     '''
     # Dessine la facade
-    pass
+    facade(x, y_sol, c_facade, 0)
 
     # Construit les 3 éléments (1 porte et 2 fenetres)
-
-    pass
+    for i in range(3):
+        if randint(0,1) == 0:
+            fenetre(x+15+i*40, y_sol)
+        else:
+            if randint(0,1) == 0:
+                porte(x+15+i*40, y_sol*60)
+            else:
+                porte2(x+15+i*40, y_sol*60)
 
 if __name__ == '__main__':
     rdc(0,0,"red","green")
