@@ -21,14 +21,15 @@ def rdc(x, y_sol, c_facade, c_porte):
     facade(x, y_sol, c_facade, 0)
 
     # Construit les 3 éléments (1 porte et 2 fenetres)
+    portePos = randint(0,3)
     for i in range(3):
-        if randint(0,1) == 0:
-            fenetre(x-40+i*40, y_sol)
-        else:
+        if portePos == i:
             if randint(0,1) == 0:
                 porte(x-40+i*40, y_sol, c_porte)
             else:
                 porte2(x-40+i*40, y_sol, c_porte)
+        else:
+            fenetre(x-40+i*40, y_sol)
 
 if __name__ == '__main__':
     rdc(0,0,"red","green")
