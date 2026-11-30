@@ -9,8 +9,9 @@ def toit2(x, y_sol, niveau):
         niveau : num du niveau (0 pour les rdc, ...)
     Cette fonction dessine un toit plat d'épaisseur 10 pixels et mesurant 140 pixels de large
     '''
-    pass
-
+    turtle.pensize(10)
+    trait(x-80,y_sol+niveau*60+60,x+80,y_sol+niveau*60+60)
+    
 if __name__ == '__main__':
     toit2(0,0,0)
     # On ferme la fenêtre s'il y a un clique gauche

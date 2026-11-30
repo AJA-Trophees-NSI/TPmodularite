@@ -17,11 +17,12 @@ def immeuble(x, y_sol):
     '''
     # Nombre d'étage (aléatoire)
 
-    pass
+    nbEtage = randint(0,4)
 
     #Couleurs des éléments (aléatoire)
 
-    pass
+    couleurPorte = couleur_aleatoire()
+    couleurFacade = couleur_aleatoire()
 
     # Dessin du RDC
 
@@ -29,11 +30,12 @@ def immeuble(x, y_sol):
 
     # Dessin des étages
 
-    pass
+    for i in range(nbEtage):
+        etage(x, y_sol, couleurFacade, i+1)
 
     # Dessin du toit
 
-    pass
+    toit(x, y_sol, nbEtage)
 
 if __name__ == '__main__':
     immeuble(0,0)
