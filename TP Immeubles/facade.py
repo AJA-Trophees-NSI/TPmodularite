@@ -14,7 +14,7 @@ def facade(x, y_sol, couleur, niveau):
     turtle.colormode(255)
     turtle.fillcolor(couleur)
     turtle.begin_fill()
-    rectangle(x,y_sol+niveau*60, 140,60)
+    rectangle(x-70,y_sol+niveau*60, 140,60)
     turtle.end_fill()
 
 if __name__ == '__main__':

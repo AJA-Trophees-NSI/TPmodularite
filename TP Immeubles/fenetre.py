@@ -12,7 +12,7 @@ def fenetre(x,y):
     '''
     turtle.fillcolor("lightblue")
     turtle.begin_fill()
-    rectangle(x,y+20,30,30)
+    rectangle(x-15,y+20,30,30)
     turtle.end_fill()
 
 if __name__ == '__main__':
