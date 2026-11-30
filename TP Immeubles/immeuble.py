@@ -26,7 +26,7 @@ def immeuble(x, y_sol):
 
     # Dessin du RDC
 
-    pass
+    rdc(x, y_sol, couleurFacade, couleurPorte)
 
     # Dessin des étages
 
