@@ -12,13 +12,16 @@ def fenetre_balcon(x,y):
         puis le balcon
     '''
     # porte-fenetre
-
+    turtle.fillcolor("lightblue")
+    turtle.begin_fill()
     rectangle(x,y,30,50)
+    turtle.end_fill()
 
     # balcon
-
+    turtle.pensize(3)
     for i in range (7):
         rectangle(x+25-i*5,y,10,25)
+    turtle.pensize(1)
 
 
 
